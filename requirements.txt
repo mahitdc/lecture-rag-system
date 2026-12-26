@@ -1,0 +1,7 @@
+faster-whisper
+streamlit
+faiss-cpu
+langchain-community
+langchain-google-genai
+langchain-text-splitters
+python-dotenv
