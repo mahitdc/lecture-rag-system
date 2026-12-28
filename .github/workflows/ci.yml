@@ -21,4 +21,4 @@ jobs:
         run: pip install langchain-text-splitters pytest
 
       - name: Run unit tests
-        run: PYTHONPATH=. python -m pytest -v
+        run: PYTHONPATH=. python -m pytest tests/ -v
